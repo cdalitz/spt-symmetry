@@ -347,7 +347,7 @@ Institute for Pattern Recognition
 Niederrhein University of Applied Sciences  
 Krefeld, Germany
 
-Licensed under the [GNU GPL v3.0](LICENSE)
+Licensed under the [GNU GPL v3.0](LICENSE). 
 Attribution is to be made by citing the following paper:
 
 > C. Dalitz, J. Beeker: "Symmetry Detection with Patch Embedding Models
