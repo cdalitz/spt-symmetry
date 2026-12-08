@@ -44,7 +44,7 @@ python3 -m venv /path/to/py3.xy.venv
 source /path/to/py3.xy.venv/bin/activate
 ```
 
-**Windows (PowerShell):**
+or in the PowerShell on Windows with
 
 ```powershell
 python -m venv /path/to/py3.xy.venv
@@ -325,7 +325,7 @@ Troubleshooting
 
   `DinoExtractor` (and `Dinov2Extractor`) loads weights with `local_files_only=True`. Download the checkpoint first using `hf download <model_name>`.
 
-* **`RuntimeError: shape '[H, W, C]' is invalid for input of size ...` when adding a custom extractor**
+* **`RuntimeError: shape '[H, W, C]' is invalid for input of size ...`** when adding a custom extractor
 
   Ensure your `ModelExtractor.get_patch_tokens` implementation removes all non-spatial tokens (`[CLS]` and register tokens) and passes `size={"height": proc_height, "width": proc_width}` with `do_center_crop=False` to the image processor.
 * `CUDA out of memory`
@@ -334,15 +334,15 @@ Reduce the image resolution or free up GPU memory used by other processes. The a
 * `No module named 'pandas'`
 Run `pip install -r requirements.txt` — pandas is included.
 
-* **`torch.cuda.is_available()` returns `False`**
+* **`torch.cuda.is_available()`** returns **`False`**
 
-  Verify that your installed PyTorch wheel matches CUDA 12.4 by re-running the PyTorch installation command from [Section 1](#Installation).
+  Verify that your installed PyTorch wheel matches CUDA 12.4 by re-running the PyTorch installation command from section [Installation](#Installation).
 
 
 Authors & Copyright
 -------------------
 
-Copyright (C) 2026 Jan Beeker and Christoph Dalitz.
+Copyright (C) 2026 by Jan Beeker and Christoph Dalitz.
 Institute for Pattern Recognition  
 Niederrhein University of Applied Sciences  
 Krefeld, Germany
