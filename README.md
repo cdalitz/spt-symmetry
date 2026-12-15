@@ -22,10 +22,10 @@ The implementation supports DINOv3 and Franca. Additional patch embedding models
 System Requirements
 -------------------
 
-Numbers in parentheses refer to the version with which we had tested teh code.
+Numbers in parentheses refer to the version with which we had tested the code.
 It should run with newer and (presumably) older versions, too.
 
- - *Python* (3.12)
+ - *Python* (3.10)
  - *Git* Required to install Git-based dependencies, including Franca
  - *CUDA* (12.4) is required for GPU-accelerated PyTorch builds (`+cu124`)
  - *GPU VRAM* (>= 8 GB recommended) for faster Images processing
@@ -78,7 +78,9 @@ On macOS, follow the platform-specific instructions on the [PyTorch installation
    pip3 install -r requirements.txt
    ```
 
-   > **Note:** If `pip` replaces the CUDA build of `torch` with a CPU build during step 3, re-run the installation command from step 2.
+   > **Notes:**
+   >  - If `pip` replaces the CUDA build of `torch` with a CPU build during step 3, re-run the installation command from step 2.
+   >  - If the given package versions are not available fpr your python version, replace them in `requirements.txt` with the latest available version.
 
 4. Check the installation
 
