@@ -80,7 +80,7 @@ On macOS, follow the platform-specific instructions on the [PyTorch installation
 
    > **Notes:**
    >  - If `pip` replaces the CUDA build of `torch` with a CPU build during step 3, re-run the installation command from step 2.
-   >  - If the given package versions are not available fpr your python version, replace them in `requirements.txt` with the latest available version.
+   >  - If the given package versions are not available for your python version, replace them in `requirements.txt` with the latest available version.
 
 4. Check the installation
 
@@ -334,7 +334,7 @@ Troubleshooting
 Reduce the image resolution or free up GPU memory used by other processes. The algorithm processes images sequentially, so memory usage is limited to one image at a time.
 
 * `No module named 'pandas'`
-Run `pip install -r requirements.txt` — pandas is included.
+Run `pip3 install -r requirements.txt` — pandas is included.
 
 * **`torch.cuda.is_available()`** returns **`False`**
 
