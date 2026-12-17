@@ -25,8 +25,13 @@ def heatmap_figure(image, heatmap, ax=None, title=None):
     )
     heatmap_np = heatmap_scaled.squeeze().cpu().numpy()
 
+    dpi = 100
     if ax is None:
-        fig, ax = plt.subplots(figsize=(8, 8))
+        #fig, ax = plt.subplots(figsize=(8, 8))
+        fig, ax = plt.subplots(
+            figsize=(img_width / dpi, img_height / dpi),
+            dpi=dpi
+        )
     else:
         fig = ax.figure
     ax.imshow(image.convert('L'))
